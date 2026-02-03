@@ -1,0 +1,8 @@
+Logging to new file now
+Simulation finished
+Logging to new file now
+Simulation finished
+Logging to new file now
+Simulation finished
+Logging to new file now
+Simulation finished
